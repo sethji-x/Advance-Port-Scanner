@@ -1,0 +1,19 @@
+{
+    "target": "45.33.32.156",
+    "scan_time": "2026-05-02 23:41:22.178897",
+    "os_guess": "Unknown (TTL=46)",
+    "open_ports": [
+        {
+            "port": 22,
+            "service": "SSH",
+            "banner": null,
+            "status": "open"
+        },
+        {
+            "port": 80,
+            "service": "HTTP",
+            "banner": null,
+            "status": "open"
+        }
+    ]
+}

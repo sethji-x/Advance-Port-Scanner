@@ -1,0 +1,3 @@
+Target,Port,Service,Banner,Status
+45.33.32.156,22,SSH,,open
+45.33.32.156,80,HTTP,,open

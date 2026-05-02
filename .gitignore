@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Output files (actual scan results ko exclude karne ke liye — private rakh)
+output/*.json
+output/*.csv
+
+# VS Code settings
+.vscode/
+*.log
+
+# OS junk files
+.DS_Store
+Thumbs.db
